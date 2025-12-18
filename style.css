@@ -1,0 +1,16 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffcc00; /* Thêm màu nền mới */
+    text-align: center;
+}
+
+header {
+    color: green;
+    font-size: 3em;
+}
+
+.message img {
+    width: 80%;
+    max-width: 400px;
+    margin-top: 20px;
+}
